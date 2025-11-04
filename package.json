@@ -1,0 +1,12 @@
+{
+  "name": "ai-passport-photo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "parcel public/index.html --open",
+    "build": "parcel build public/index.html --public-url ./"
+  },
+  "dependencies": {
+    "parcel": "^2.9.3"
+  }
+}

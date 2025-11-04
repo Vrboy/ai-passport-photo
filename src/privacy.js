@@ -1,0 +1,1 @@
+// placeholder - privacy is included in index page for this MVP
